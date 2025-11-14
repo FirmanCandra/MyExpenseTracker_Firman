@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">MyExpenseTracker</string>
+
+    <string-array name="expense_categories">
+        <item>Makanan</item>
+        <item>Transportasi</item>
+        <item>Hiburan</item>
+        <item>Belanja</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <!-- Untuk filter, ada opsi "Semua Kategori" -->
+    <string-array name="expense_categories_filter">
+        <item>Semua Kategori</item>
+        <item>Makanan</item>
+        <item>Transportasi</item>
+        <item>Hiburan</item>
+        <item>Belanja</item>
+        <item>Lainnya</item>
+    </string-array>
+
+</resources>
